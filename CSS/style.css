@@ -14,7 +14,7 @@ header{
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
-    background: url(/img/fondoherro.png);
+    background: url(../img/fondoherro.png);
     background-size: cover;
     background-position: center;
 }
@@ -389,7 +389,8 @@ main #Ruta .titulo{
     flex-wrap: wrap;
 }
 main #Ruta .titulo h3{
-    width: 1119px;
+    width: 100%;
+    max-width: 1119px;
     color: #000;
     text-align: center;
     font-family: "Russo One";

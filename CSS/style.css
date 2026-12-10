@@ -1,3 +1,4 @@
+/* Estilos generales */
 *{
     padding: 0;
     margin: 0;
@@ -6,6 +7,7 @@
     text-transform: capitalize;
     border: 0;
 }
+/* portada */
 header{
     display: flex;
     width: 100%;
@@ -18,6 +20,7 @@ header{
     background-size: cover;
     background-position: center;
 }
+/* menu */
 header nav{
     display: flex;
     height: 142px;
@@ -66,7 +69,6 @@ header .contenido{
     justify-content: flex-end;
     align-items: flex-start;
     align-self: stretch;
-/* background-color: beige; */
 }
 header .contenido .texto_contenido{
     display: flex;
@@ -111,6 +113,7 @@ header .contenido .btn a{
     font-weight: 400;
     line-height: normal;
 }
+/* Nosotros */
 main .nosotros{
     display: flex;
     width: 100%;
@@ -182,6 +185,7 @@ main .nosotros .imagenes .imagen2 img{
     width: 365px;
     max-width: 100%;
 }
+/* Patrocinadores especiales */
 main .patrocinadores{
     display: flex;
     width: 100%;
@@ -284,6 +288,7 @@ main .patrocinadores .dota h2{
     font-weight: 700;
     line-height: normal;
 }
+/* Flyler */
 main #fyler{
     display: flex;
 width: 100%;
@@ -300,6 +305,7 @@ main #fyler img{
     /* min-width: 1318px; */
     height: auto;
 }
+/* Definicion de lo que trata la actividad */
 main #definicion {
     display: flex;
     width: 100%;
@@ -367,6 +373,7 @@ main #definicion .btn a{
     font-weight: 400;
     line-height: normal;
 }
+/* Ruta */
 main #Ruta{
     display: flex;
     width: 100%;
@@ -436,6 +443,7 @@ main #Ruta .etapa3{
 main #Ruta .etapa3 p span{
     color: #D80000;
 }
+/* Cronograma */
 main .cronograma{
     display: flex;
     align-items: center;
@@ -485,6 +493,7 @@ main .cronograma .etapa-texto ol{
     line-height: 1.4;
     font-weight: 700;
 }
+/* Efecto del curso en las imagenes */
 @media (hover: hover) and (pointer: fine){
     main .cronograma .etapa{
         position: relative;
@@ -519,17 +528,7 @@ main .cronograma .etapa-texto ol{
         font-size: 20px;
     }
 }
-/* body{
-    background: #FAFFED;
-}
-main section{
-    margin-top: 170px;
-}
-@media (max-width: 767px){
-    main section{
-        margin-top: 90px;
-    }
-} */
+/* Uniforme */
 main #uniforme .titulo h2{
     color: #000;
     font-family: "Russo One";
@@ -551,6 +550,7 @@ main #uniforme img{
     max-width: 900px;
     height: auto;
 }
+/* Carrucel patrocinadores */
 #cajapatrocinos{
     --visibles: 3;
     background: #FFF;
@@ -587,10 +587,11 @@ main #uniforme img{
     max-width: 200px;
     height: auto;
 }
+/* Efecto del carrucel */
 @media (max-width: 767px){
     #cajapatrocinos{ --visibles: 1; }
 }
-/* ===== FORMULARIO ===== */
+/* Registro*/
 main #registro .registro{
     display: flex;
     flex-direction: column;
@@ -671,7 +672,7 @@ main #registro button{
     font-size: 20px;
     cursor: pointer;
 }
-/* ===== FOOTER ===== */
+/* Footer*/
 footer{
     display: flex;
     flex-wrap: wrap;

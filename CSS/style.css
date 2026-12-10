@@ -78,7 +78,7 @@ header .contenido h1{
     color: #F2622E;
     margin: 0;
     font-family: "Russo One";
-    font-size: clamp(32px, 8vw, 70px);
+    font-size: clamp(36px, 11vw, 70px);
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -87,7 +87,7 @@ header .contenido p{
     color: #FFF;
     margin: 0;
     font-family: Montserrat;
-    font-size: 25px;
+    font-size: clamp(16px, 2.5vw, 25px);
     font-style: normal;
     font-weight: 500;
     line-height: normal;
@@ -134,7 +134,7 @@ main .nosotros .titulo h2{
     color: #FFF;
     text-align: center;
     font-family: "Russo One";
-    font-size: 64px;
+    font-size: clamp(16px, 2.5vw, 32px);
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -618,7 +618,7 @@ main #registro form{
     width: 100%;
     max-width: 900px;
 }
-main #registro .col{
+main #registro .columna{
     display: flex;
     flex-direction: column;
     gap: 18px;

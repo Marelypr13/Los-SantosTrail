@@ -26,6 +26,10 @@ function abrirpago(evento) {
     evento.preventDefault();
     pago.classList.add("abierto");
 }
+// boton del formulario
+function abrirformulario() {
+    pago.classList.add("abierto");
+}
 
 // cerrar la ventana de pago
 function cerrarpago() {

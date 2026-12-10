@@ -78,7 +78,7 @@ header .contenido h1{
     color: #F2622E;
     margin: 0;
     font-family: "Russo One";
-    font-size: 70px;
+    font-size: clamp(32px, 8vw, 70px);
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -211,7 +211,7 @@ main .patrocinadores .titulo3{
     font-family: "Russo One";
 }
 main .patrocinadores .titulo3 h2{
-    font-size: 64px;
+    font-size: clamp(28px, 6vw, 64px);
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -324,7 +324,7 @@ main #definicion .titulo h3{
     color: #174A32;
     text-align: center;
     font-family: "Russo One";
-    font-size: 64px;
+    font-size: clamp(28px, 6vw, 64px);
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -332,8 +332,6 @@ main #definicion .titulo h3{
 main #definicion .parrafoo{
     flex-shrink: 0;
     align-self: stretch;
-    /* flex-wrap: wrap; */
-    /* gap: 20px; */
     padding: 0 24px 50px;
 
 }
@@ -342,7 +340,7 @@ main #definicion .parrafoo p{
     height: auto;
     color: #000;
     font-family: Montserrat;
-    font-size: 36px;
+    font-size: clamp(16px, 2.5vw, 36px);
     font-style: normal;
     font-weight: 500;
     line-height: normal;
@@ -394,7 +392,7 @@ main #Ruta .titulo h3{
     color: #000;
     text-align: center;
     font-family: "Russo One";
-    font-size: 64px;
+    font-size: clamp(28px, 6vw, 64px);
     font-style: normal;
     font-weight: 400;
     line-height: normal;

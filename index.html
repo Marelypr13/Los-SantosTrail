@@ -23,7 +23,8 @@
             <div class="logo" id="logo">
                 <img src="img/Logo los Santos Trail Nuevo.png" alt="">
             </div>
-            <div class="menu">
+            <button class="hamburguesa" id="boton"><i class="fa-solid fa-bars"></i></button>
+            <div class="menu" id="menu">
                 <a href="#Inicio">Inicio</a>
                 <a href="#Nosotros">Nosotros</a>
                 <a href="#Ruta">Ruta</a>
@@ -198,6 +199,144 @@
                 <img src="img/Captura de pantalla 2026-12-01 213646.png" alt="">
             </div>
         </section>
+        <section>
+            <div id="cajapatrocinos">
+                <div class="titulo">
+                    <h3>
+                        Nuestros Patrocinadores
+                    </h3>
+                </div>
+                <div class="patro-ventana">
+                <div class="patrocinios">
+                    
+                    <div class="patropower">
+                        <img src="img/logo power.webp" alt="">
+                    </div>
+                    <div class="patrobn">
+                        <img src="img/bn_0.png" alt="">
+                    </div>
+                    <div class="patrococa">
+                        <img src="img/coca-cola_zero-logo_brandlogos.net_a1zap-512x516.png" alt="">
+                    </div>
+                    <div class="patrocope">
+                        <img src="img/log copee.png" alt="">
+                    </div>
+                    <div class="patronutri">
+                        <img src="img/nutri lgo.png" alt="">
+                    </div>
+                    <div class="patrodota">
+                        <img src="img/Dota.png" alt="">
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+                <section id="registro">
+            <div class="registro">
+                <div class="titulo">
+                    <h2>Regístrate para recibir más novedades</h2>
+                </div>
+
+                <form action="#" method="post">
+                    <div class="col col-izq">
+                        <div class="campo">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+                        </div>
+                        <div class="campo">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Email" required>
+                        </div>
+                        <div class="campo">
+                            <label for="region">Región</label>
+                            <input type="text" id="region" name="region" placeholder="Región" required>
+                        </div>
+                    </div>
+
+                    <div class="col col-der">
+                        <div class="campo">
+                            <label for="idioma">Idioma</label>
+                            <select id="idioma" name="idioma" required>
+                                <option value="">Idioma</option>
+                                <option value="es">Español</option>
+                                <option value="en">Inglés</option>
+                            </select>
+                        </div>
+                        <button type="submit">Inscríbete</button>
+                    </div>
+                </form>
+            </div>
+        </section>
     </main>
+        <footer>
+        <nav class="footer-links">
+            <a href="#">Información</a>
+            <a href="#">Contacto</a>
+            <a href="#">Explora</a>
+            <a href="#">Términos y condiciones</a>
+        </nav>
+
+        <div class="redes">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </footer>
+        <div class="pago" id="pago">
+        <div class="pagoventana">
+            <button class="pagocerrar" onclick="cerrarpago()">X</button>
+
+            <div class="pagoinfo">
+                <img class="pagoflyer" src="img/fyler.png" alt="">
+                <div class="pagodatos">
+                    <h2>Los Santos Trail</h2>
+                    <p>Vie 11 de Dic - Dom 13 de Dic</p>
+                    <p>San Marcos de Tarrazú, San José, Costa Rica</p>
+                </div>
+                <img class="pagologo" src="img/Logo los Santos Trail Nuevo.png" alt="">
+            </div>
+
+            <div class="pagocuerpo">
+                <div class="pagoetapas">
+                    <div class="pagoetapa">
+                        <h3>Etapa 1</h3>
+                        <p>Viernes 11 de Diciembre</p>
+                        <button onclick="comprar(1)">Comprar</button>
+                    </div>
+                    <div class="pagoetapa">
+                        <h3>Etapa 2</h3>
+                        <p>Sábado 12 de Diciembre</p>
+                        <button onclick="comprar(2)">Comprar</button>
+                    </div>
+                    <div class="pagoetapa">
+                        <h3>Etapa 3</h3>
+                        <p>Domingo 13 de Diciembre</p>
+                        <button onclick="comprar(3)">Comprar</button>
+                    </div>
+                </div>
+
+                <div class="pagocesta">
+                    <h3>Tu Cesta</h3>
+                    <div class="cajacesta">
+                        <p id="vacio">No hay nada agregado aún</p>
+                        <p id="cesta1" class="oculto">Etapa 1</p>
+                        <p id="cesta2" class="oculto">Etapa 2</p>
+                        <p id="cesta3" class="oculto">Etapa 3</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagosinpe" id="sinpe">
+                <img class="imgsinpe" src="img/sinpe.png" alt="">
+                <h3>Pago por Sinpe Móvil</h3>
+                <p class="numerosinpe">0000-0000</p>
+                <div class="comprobante">
+                    <h3>Comprobante</h3>
+                    <span>+</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
 </body>
 </html>

@@ -532,24 +532,460 @@ main section{
         margin-top: 90px;
     }
 } */
-main #uniforme{
-    display: flex;
-width: 100%;
-padding: 10px 50px;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-align-content: center;
-gap: 10px;
-flex-wrap: wrap;
-background: #FAFFED;
-}
 main #uniforme .titulo h2{
-color: #000;
-font-family: "Russo One";
-font-size: 64px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
-text-align: center;
+    color: #000;
+    font-family: "Russo One";
+    font-size: clamp(32px, 8vw, 64px);
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+}
+main #uniforme .uniforme{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+main #uniforme img{
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+}
+#cajapatrocinos{
+    --visibles: 3;
+    background: #FFF;
+    padding: 30px 20px;
+}
+#cajapatrocinos .titulo{
+    text-align: center;
+    margin-bottom: 20px;
+}
+#cajapatrocinos .titulo h3{
+    font-family: "Russo One";
+    font-weight: 400;
+    font-size: clamp(24px, 5vw, 40px);
+    color: #000;
+}
+.patro-ventana{
+    overflow: hidden;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.patrocinios{
+    display: flex;
+    transition: transform 0.6s ease;
+}
+.patrocinios > div{
+    flex: 0 0 calc(100% / var(--visibles));
+    padding: 0 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.patrocinios img{
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+}
+@media (max-width: 767px){
+    #cajapatrocinos{ --visibles: 1; }
+}
+/* ===== FORMULARIO ===== */
+main #registro .registro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 20px 60px;
+    background: #FFF;
+}
+main #registro .titulo h2{
+    background: #4D4D4D;
+    color: #FFF;
+    font-family: "Russo One";
+    font-size: clamp(24px, 5vw, 48px);
+    font-weight: 400;
+    text-align: center;
+    text-transform: none;
+    padding: 4px 16px;
+}
+main #registro form{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px 90px;
+    width: 100%;
+    max-width: 900px;
+}
+main #registro .col{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    flex: 1 1 300px;
+    max-width: 400px;
+}
+main #registro label{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+main #registro input,
+main #registro select{
+    width: 100%;
+    height: 44px;
+    padding: 0 16px;
+    border-radius: 12px;
+    background: #8BA396;
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: none;
+}
+main #registro input::placeholder{
+    color: #FFF;
+    opacity: 1;
+}
+main #registro select{
+    appearance: none;
+    cursor: pointer;
+}
+main #registro select option{
+    color: #000;
+}
+main #registro input:focus,
+main #registro select:focus{
+    outline: 3px solid #F2622E;
+}
+main #registro button{
+    align-self: center;
+    padding: 16px 28px;
+    border-radius: 12px;
+    background: #F2622E;
+    color: #FFF;
+    font-family: "Russo One";
+    font-size: 20px;
+    cursor: pointer;
+}
+/* ===== FOOTER ===== */
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    min-height: 220px;
+    padding: 40px 50px;
+    background: #000;
+}
+footer .footer-links{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px 60px;
+}
+footer .footer-links a{
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+}
+footer .footer-links a:hover{
+    color: #F2622E;
+}
+footer .redes{
+    display: flex;
+    gap: 20px;
+}
+footer .redes a{
+    color: #FFF;
+    font-size: 40px;
+}
+footer .redes a:hover{
+    color: #F2622E;
+}
+/* seccion de pago */
+.pago{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+    padding: 20px;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    background: rgba(0, 0, 0, 0.7);
+}
+.pago.abierto{
+    display: flex;
+}
+.pago *{
+    text-transform: none;
+}
+.oculto{
+    display: none;
+}
+.pagoventana{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 18px;
+    background: #FFF;
+    font-family: Montserrat;
+}
+.pagocerrar{
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    background: transparent;
+    font-size: 28px;
+    cursor: pointer;
+}
+.pagoinfo{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.pagoflyer{
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+}
+.pagodatos{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.pagologo{
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+}
+.pagocuerpo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.pagoetapas{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    flex: 1 1 320px;
+}
+.pagoetapa{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 20px;
+    border-radius: 40px;
+    background: #3D3D3D;
+    color: #FFF;
+}
+.pagoetapa button{
+    padding: 6px 12px;
+    border-radius: 4px;
+    background: #F2622E;
+    color: #FFF;
+    font-weight: 700;
+    cursor: pointer;
+}
+.pagocesta{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1 1 280px;
+}
+.pagocesta h3{
+    padding: 8px;
+    border-radius: 20px;
+    background: #BDBDBD;
+    text-align: center;
+}
+.cajacesta{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 150px;
+    padding: 20px;
+    border: 1px solid #000;
+    border-radius: 18px;
+    font-weight: 700;
+    text-align: center;
+}
+.pagosinpe{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+.imgsinpe{
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.numerosinpe{
+    width: 100%;
+    max-width: 400px;
+    padding: 16px;
+    border-radius: 12px;
+    background: #BDBDBD;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+}
+.comprobante{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 400px;
+    min-height: 140px;
+    padding: 20px;
+    border: 1px solid #000;
+    border-radius: 18px;
+    cursor: pointer;
+}
+.comprobante span{
+    font-size: 40px;
+    font-weight: 700;
+}
+/* color al pasar el cursor por los botones */
+header .contenido .btn:hover{
+    background: #9F401E;
+}
+main #definicion .btn:hover{
+    background: #9F401E;
+}
+main #registro button:hover{
+    background: #9F401E;
+}
+.pagoetapa button:hover{
+    background: #9F401E;
+}
+.pagocerrar:hover{
+    color: #9F401E;
+}
+/* nav fijo */
+html{
+    scroll-padding-top: 142px;
+    scroll-behavior: smooth;
+}
+header{
+    padding-top: 142px;
+}
+header nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 0 50px;
+    z-index: 100;
+}
+/* menu hamburguesa */
+.hamburguesa{
+    display: none;
+}
+@media (max-width: 900px){
+    header nav{
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+    .hamburguesa{
+        display: block;
+        background: transparent;
+        color: #FFF;
+        font-size: 36px;
+        cursor: pointer;
+    }
+    header nav .menu{
+        display: none;
+        position: absolute;
+        top: 110px;
+        right: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        height: auto;
+        padding: 30px;
+        border: 0;
+        border-radius: 12px;
+        background: #000;
+    }
+    header nav .menu.mostrar{
+        display: flex;
+    }
+}
+/* menu hamburguesa */
+.hamburguesa{
+    display: none;
+}
+@media (max-width: 900px){
+    header nav{
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+    .hamburguesa{
+        display: block;
+        background: transparent;
+        color: #FFF;
+        font-size: 36px;
+        cursor: pointer;
+    }
+    header nav .menu{
+        display: none;
+        position: absolute;
+        top: 0;
+        right: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 35px;
+        width: 150px;
+        height: auto;
+        padding: 35px 25px;
+        border: 0;
+        border-radius: 0;
+        background: #000;
+    }
+    header nav .menu a{
+        font-size: 18px;
+    }
+    header nav .menu.mostrar{
+        display: flex;
+    }
+}
+html{
+    overflow-x: hidden;
+}
+body{
+    overflow-x: hidden;
+    max-width: 100%;
+}
+img{
+    max-width: 100%;
+    height: auto;
 }
